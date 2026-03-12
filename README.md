@@ -18,7 +18,7 @@ I am a **BSc IT** graduate with a **PG in Data Science (BI Specialization)** fro
 
 | Week | Project Name | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **01** | *Loading...* | TBD | |
+| **01** | *SuperStore Sales* | TBD | |
 
 ---
 
