@@ -13,15 +13,6 @@ I am a **BSc IT** graduate with a **PG in Data Science (BI Specialization)** fro
 
 ---
 
-### 🚀 The "Weekly BI Project" Challenge
-*I am committed to uploading one full-scale BI project every week to sharpen my skills and build a transparent portfolio.*
-
-| Week | Project Name | Tech Stack | Link |
-| :--- | :--- | :--- | :--- |
-| **01** | *SuperStore Sales* | TBD | |
-
----
-
 ### 🌱 Education & Certifications
 * **PG in Data Science (BI Specialization)** | IIIT Bangalore & UpGrad
 * **BSc in Information Technology** | University of Mmumbai
